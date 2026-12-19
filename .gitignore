@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.Rproj.user/
+.RData
+.RDataTmp
+.Rhistory
+.Ruserdata
+Rplots.pdf
+*.Rproj
+.DS_Store
+Thumbs.db
+*.zip
+national_source_data/
+National_source_data/
+figures/expanded/

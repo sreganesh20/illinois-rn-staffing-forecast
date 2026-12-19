@@ -1,0 +1,7 @@
+cohort,method,cases,mae,hits
+full,mean4,25524,5.4811727061958715,174
+full,calibrated_mean4,25524,5.4773202524567495,176
+full,long_refit,25524,5.204456943919462,182
+matched_eight_week,mean4,25508,5.4810137479798,174
+matched_eight_week,mean8,25508,5.596516114182428,164
+matched_eight_week,long_refit,25508,5.203831786789964,182

@@ -1,0 +1,36 @@
+quarter     method  weeks  cases      mae  hits  unknown  mean_selected_gap
+ 2025Q4  augmented     13   8518 5.358149    52        0          29.079348
+ 2025Q4 long_refit     13   8518 5.288041    59        0          29.763983
+ 2025Q4      mean4     13   8518 5.622278    52        0          28.877852
+ 2025Q4   original     13   8518 6.901747    37        0          23.119360
+ 2025Q4     repeat     13   8518 8.231609    30        0          21.865165
+ 2026Q1  augmented     13   8510 5.181298    59        0          30.630597
+ 2026Q1 long_refit     13   8510 5.119262    60        0          30.211838
+ 2026Q1      mean4     13   8510 5.387406    61        0          30.701462
+ 2026Q1   original     13   8510 6.660420    38        0          20.438559
+ 2026Q1     repeat     13   8510 7.765070    41        0          22.044891
+ 2026Q2  augmented     13   8496 5.252346    60        0          28.314309
+ 2026Q2 long_refit     13   8496 5.206068    63        0          30.161282
+ 2026Q2      mean4     13   8496 5.433834    61        0          29.235149
+ 2026Q2   original     13   8496 6.632720    52        0          25.023508
+ 2026Q2     repeat     13   8496 7.647229    48        0          24.498136
+    method  weeks  cases      mae  hits  unknown  mean_selected_gap
+ augmented     39  25524 5.263931   171        0          29.341418
+long_refit     39  25524 5.204457   182        0          30.045701
+     mean4     39  25524 5.481173   174        0          29.604821
+  original     39  25524 6.731629   127        0          22.860476
+    repeat     39  25524 7.881302   119        0          22.802731
+Raw dates, IL homes, records: 2025-01-01 00:00:00 2026-06-30 00:00:00 666 359448
+Scored returning homes: 657
+original first and last training weekends, rows, weekends, coefficients: 2025-04-19 00:00:00 2025-05-31 00:00:00 4641 7 [ 0.19207747  0.39234584  0.54293787 -0.57183817]
+augmented first and last training weekends, rows, weekends, coefficients: 2025-05-10 00:00:00 2025-05-31 00:00:00 2652 4 [-1.45231235 -0.20631891  0.23293816 -1.57506564  0.99934564]
+long_refit first and last training weekends, rows, weekends, coefficients: 2025-02-08 00:00:00 2025-09-27 00:00:00 22421 34 [-0.05589495 -0.22509075  0.22323671 -2.29949291  0.9812127 ]
+PASS: independent daily reconstruction; all 25,524 cohort rows; five forecasts per row; 195 weekly evaluations; 1,950 ordered shortlist entries.
+PASS: independent facility-clustered CR1 coefficients, standard errors and confidence intervals.
+            cohort           method  cases      mae  hits
+              full            mean4  25524 5.481173   174
+              full calibrated_mean4  25524 5.477320   176
+              full       long_refit  25524 5.204457   182
+matched_eight_week            mean4  25508 5.481014   174
+matched_eight_week            mean8  25508 5.596516   164
+matched_eight_week       long_refit  25508 5.203832   182
