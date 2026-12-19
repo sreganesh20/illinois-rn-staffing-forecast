@@ -139,7 +139,7 @@ The principal conclusion is that recent weekend history provides most of the for
 
 ## Author and sources
 
-**Sre Ganesh Subramaniam Ramanathan** — M.S. Data Science, Illinois Institute of Technology. Individual MATH 564 Regression project, Fall 2026. Analysis and documentation developed with AI-assisted programming and independently checked through a second implementation.
+**Sre Ganesh Subramaniam Ramanathan** — M.S. Data Science, Illinois Institute of Technology. Individual MATH 564 Regression project, Fall 2026.
 
 - [CMS PBJ Daily Nurse Staffing data](https://data.cms.gov/quality-of-care/payroll-based-journal-daily-nurse-staffing)
 - [CMS PBJ data dictionary](https://data.cms.gov/resources/payroll-based-journal-daily-nurse-staffing-data-dictionary)
